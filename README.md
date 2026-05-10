@@ -15,7 +15,7 @@ The **Multi Currency Exchange System** is a full-featured currency conversion pl
 
 ## 🌐 Live Demo
 
-> **[🚀 Click here to open the live app](https://YOUR-APP-NAME.streamlit.app)**
+> **[🚀 Click here to open the live app](https://ned-currency-exchange.streamlit.app)**
 
 ---
 
