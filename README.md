@@ -58,7 +58,7 @@ The **Multi Currency Exchange System** is a full-featured currency conversion pl
 
 ## 🗂️ UML Class Diagram
 
-![UML Class Diagram](uml_diagram.png)
+![UML Class Diagram](mermaid-diagram (1))
 
 ---
 
